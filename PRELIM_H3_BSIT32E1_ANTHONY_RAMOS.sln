@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PRELIM_H3_BSIT32E1_ANTHONY_RAMOS", "PRELIM_H3_BSIT32E1_ANTHONY_RAMOS\PRELIM_H3_BSIT32E1_ANTHONY_RAMOS.csproj", "{DFAC443C-5CAC-45CB-A812-8C328236AD97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFAC443C-5CAC-45CB-A812-8C328236AD97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFAC443C-5CAC-45CB-A812-8C328236AD97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFAC443C-5CAC-45CB-A812-8C328236AD97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFAC443C-5CAC-45CB-A812-8C328236AD97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D045DD6A-8419-4D2C-AFCB-04952AA1745E}
+	EndGlobalSection
+EndGlobal
